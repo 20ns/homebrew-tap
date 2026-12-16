@@ -7,13 +7,13 @@ cask "fuelpeek" do
   desc "Codex, Claude Code and Antigravity usage limits in the menu bar"
   homepage "https://github.com/20ns/FuelPeek"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "FuelPeek.app"
 
   # Releases are ad-hoc signed but not notarized, so skip the Gatekeeper prompt for brew installs.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/FuelPeek.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/FuelPeek.app"]
   end
 
   uninstall quit: "io.github.20ns.CodexPeek"
