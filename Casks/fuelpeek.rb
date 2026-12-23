@@ -1,6 +1,6 @@
 cask "fuelpeek" do
-  version "1.1.2"
-  sha256 "174247d5bdcde21b19e4e99a3600feca25eca2a413e836c523a09455c2944391"
+  version "1.1.3"
+  sha256 "5f1ab45b2df88b9cd4e708b39c652c8ef5bd52c89ce9a89c0eb9b804ce0f9155"
 
   url "https://github.com/20ns/FuelPeek/releases/download/v#{version}/FuelPeek.dmg"
   name "FuelPeek"
